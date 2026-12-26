@@ -1,0 +1,86 @@
+# Table commune des classes : tous les datasets sont ramenés à ces 10 super-classes.
+classes: [person, rider, car, truck, bus, train, motorcycle, bicycle, traffic light, traffic sign]
+classes_fr: [piéton, cycliste/motard, voiture, camion, bus, train/tram, moto, vélo, feu, panneau]
+
+families:
+  Véhicules: [car, truck, bus, train, motorcycle, bicycle]
+  Usagers: [person, rider]
+  Signalisation: [traffic light, traffic sign]
+  Infrastructure: [roundabout, crosswalk]     # uniquement avec MTSD (voir mtsd_infrastructure)
+
+# Les deux nomenclatures BDD100K (2018 et 2020) sont acceptées.
+bdd100k:
+  person: person
+  pedestrian: person
+  rider: rider
+  car: car
+  truck: truck
+  bus: bus
+  train: train
+  motor: motorcycle
+  motorcycle: motorcycle
+  bike: bicycle
+  bicycle: bicycle
+  traffic light: traffic light
+  traffic sign: traffic sign
+
+kitti:
+  Car: car
+  Truck: truck
+  Pedestrian: person
+  Cyclist: rider
+  Tram: train
+# Objets ambigus : ni comptés comme manqués, ni comme fausses alertes
+kitti_ignore:
+  Van: car
+  Person_sitting: person
+
+# MTSD : tout panneau -> "traffic sign", sauf deux types qui forment la famille Infrastructure
+mtsd_infrastructure:
+  roundabout: [regulatory--roundabout, warning--roundabout]
+  crosswalk: [information--pedestrians-crossing, warning--pedestrians-crossing, regulatory--pedestrians-crossing]
+
+gtsrb_fr:
+- Limite 20
+- Limite 30
+- Limite 50
+- Limite 60
+- Limite 70
+- Limite 80
+- Fin limite 80
+- Limite 100
+- Limite 120
+- Dépassement interdit
+- Dépassement interdit PL
+- Priorité à l'intersection
+- Route prioritaire
+- Cédez le passage
+- Stop
+- Circulation interdite
+- Interdit aux PL
+- Sens interdit
+- Danger
+- Virage à gauche
+- Virage à droite
+- Virages successifs
+- Cassis
+- Chaussée glissante
+- Chaussée rétrécie
+- Travaux
+- Feux tricolores
+- Piétons
+- Enfants
+- Cyclistes
+- Neige ou verglas
+- Animaux sauvages
+- Fin d'interdictions
+- Tourner à droite
+- Tourner à gauche
+- Tout droit
+- Tout droit ou à droite
+- Tout droit ou à gauche
+- Contourner par la droite
+- Contourner par la gauche
+- Giratoire
+- Fin dépassement interdit
+- Fin dépassement interdit PL

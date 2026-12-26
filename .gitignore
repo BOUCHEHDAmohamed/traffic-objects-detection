@@ -1,0 +1,14 @@
+datasets/
+runs/
+logs/
+results/preds/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.pt
+~$*
+# seuls les trois modèles de la démo sont publiés
+!weights/yolo26s_bdd_1280.pt
+!weights/sign_classifier.pt
+!weights/light_classifier.pt

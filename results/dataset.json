@@ -1,0 +1,28 @@
+{
+ "images": 20000,
+ "objets": 369440,
+ "par_classe": {
+  "person": 26358,
+  "rider": 1291,
+  "car": 204433,
+  "truck": 8733,
+  "bus": 3280,
+  "train": 31,
+  "motorcycle": 903,
+  "bicycle": 2082,
+  "traffic light": 53264,
+  "traffic sign": 69065
+ },
+ "part_petits": {
+  "person": 0.4841414371348357,
+  "rider": 0.3400464756003098,
+  "car": 0.4360303864835912,
+  "truck": 0.17038818275506698,
+  "bus": 0.15426829268292683,
+  "train": 0.1935483870967742,
+  "motorcycle": 0.2757475083056478,
+  "bicycle": 0.2574447646493756,
+  "traffic light": 0.8823407930309403,
+  "traffic sign": 0.7483095634547166
+ }
+}

@@ -1,0 +1,23 @@
+# PyTorch CUDA : pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch>=2.4
+torchvision
+ultralytics>=8.4
+timm
+albumentations
+sahi
+grad-cam
+pycocotools
+transformers
+lap
+opencv-python
+pandas
+pyarrow
+scikit-learn
+matplotlib
+requests
+pyyaml
+nbformat
+nbclient
+ipykernel
+pytest
+imageio-ffmpeg
